@@ -1,0 +1,4 @@
+# Прибрати з назви файлу .example і вказати свій пароль
+db.url=jdbc:mysql://localhost:3306/thesis_flow_lab4?serverTimezone=UTC&characterEncoding=UTF-8&sslMode=DISABLED&allowPublicKeyRetrieval=true
+db.user=root
+db.password=YOUR_PASSWORD_HERE
